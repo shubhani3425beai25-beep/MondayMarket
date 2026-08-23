@@ -1,0 +1,96 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  padding: 50px 8%;
+}
+
+.navbar h2{
+  color: rgb(98, 98, 230);
+}
+
+.links{
+  display: flex;
+  gap: 10px;
+}
+
+.links a{
+  text-decoration: none;
+  color: black;
+}
+
+button{
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  background: rgb(137, 137, 225);
+  color: black;
+}
+
+.hero-section{
+  padding: 70px 8%;
+  background: rgb(193, 193, 240);
+}
+
+.hero-section h2{
+  margin-bottom: 20px;
+}
+
+.hero-section p{
+  margin-bottom: 20px;
+  font-size: xx-large;
+}
+
+.product-section{
+  padding: 50px 8%;
+  text-align: center;
+  background: #f8f8ff;
+}
+
+.product-section h2{
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.products{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 25px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.card{
+  padding: 25px;
+  border-radius: 15px;
+  background: white;
+}
+
+.card h3{
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.card p{
+  margin: 10px 0;
+  /* font-size: 20px;
+  font-weight: bold;
+  color: rgb(98, 98, 230); */
+}
+
+.card .price{
+  font-size: 20px;
+  font-weight: bold;
+  color: rgb(98, 98, 230);
+}
+
+
+.card .category {
+  color: #777;
+  font-size: 14px;
+}
